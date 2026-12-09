@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat</title>
+</head>
+<body>
+  <div id="root">
+    
+    <div class="container hidden" id="chat-container">
+      <h1 class="chat__header">Чат</h1>
+      
+      <div class="chat__container">
+        
+        <div class="chat__userlist" id="user-list">
+         
+        </div>
+
+        <div class="chat__area">
+          <div class="chat__messages-container" id="messages">
+            
+          </div>
+          <div class="chat__messages-input">
+            <form class="form" id="message-form">
+              <div class="form__group">
+                <input type="text" class="form__input" id="message-input" placeholder="Type your message here" autocomplete="off">
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal__form active" id="modal">
+      <div class="modal__background"></div>
+      <div class="modal__content">
+        <div class="modal__header">Выберите псевдоним</div>
+        <div class="modal__body">
+          <form class="form" id="login-form">
+            <div class="form__group">
+              <label class="form__label" for="nickname-input">Псевдоним</label>
+              <input type="text" class="form__input" id="nickname-input" required>
+            </div>
+            <p class="form__hint hidden" id="error-msg">Этот никнейм уже занят</p>
+            <div class="modal__footer">
+              <button type="submit" class="modal__ok" id="continue-btn">Продолжить</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
